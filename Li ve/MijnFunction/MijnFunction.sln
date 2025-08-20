@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MijnFunction", "MijnFunction\MijnFunction.csproj", "{96D83B7F-D840-41AD-ADAD-7EE6FC407899}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TweedePoging", "TweedePoging\TweedePoging.csproj", "{97CFE58C-601D-4A18-B933-9D837D386715}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DerdePoging", "DerdePoging\DerdePoging.csproj", "{0412525F-37CF-433A-91E0-7255E24B8528}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FunctionApp1", "FunctionApp1\FunctionApp1.csproj", "{E71EB848-B6B3-481E-B0E9-CDD0F88CCEEA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{96D83B7F-D840-41AD-ADAD-7EE6FC407899}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96D83B7F-D840-41AD-ADAD-7EE6FC407899}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96D83B7F-D840-41AD-ADAD-7EE6FC407899}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96D83B7F-D840-41AD-ADAD-7EE6FC407899}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97CFE58C-601D-4A18-B933-9D837D386715}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97CFE58C-601D-4A18-B933-9D837D386715}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97CFE58C-601D-4A18-B933-9D837D386715}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97CFE58C-601D-4A18-B933-9D837D386715}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0412525F-37CF-433A-91E0-7255E24B8528}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0412525F-37CF-433A-91E0-7255E24B8528}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0412525F-37CF-433A-91E0-7255E24B8528}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0412525F-37CF-433A-91E0-7255E24B8528}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E71EB848-B6B3-481E-B0E9-CDD0F88CCEEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E71EB848-B6B3-481E-B0E9-CDD0F88CCEEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E71EB848-B6B3-481E-B0E9-CDD0F88CCEEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E71EB848-B6B3-481E-B0E9-CDD0F88CCEEA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
