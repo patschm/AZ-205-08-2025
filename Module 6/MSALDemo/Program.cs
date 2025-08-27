@@ -8,7 +8,7 @@ internal class Program
         DemoBase.Scopes = new string[] { "user.read", "profile", "openid", "email", "offline_access" }; // offline_access for refresh token
         DemoBase.TenantID = "030b09d5-7f0f-40b0-8c01-03ac319b2d71";
         DemoBase.ClientID = "0c5d75ca-66aa-479b-b39b-2b3ad6f93831";
-        DemoBase.ClientSecret = "syg7Q~Fn3sknzb.ZrRxAqT~OSMRjVY2mzLIhl";
+        DemoBase.ClientSecret = "";
 
         // AAD Endpoints
         DemoBase.TenantUrl = $"https://login.microsoftonline.com/{DemoBase.TenantID}/oauth2/v2.0/";
