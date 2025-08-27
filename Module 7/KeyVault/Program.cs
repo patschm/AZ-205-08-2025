@@ -31,21 +31,21 @@ class Program
     private static async Task ReadKeyVault()
     {
         //ClientSecretCredential cred = new ClientSecretCredential(tenentId, clientId, clientSecret);
-        //DefaultAzureCredential cred = new DefaultAzureCredential();
+        DefaultAzureCredential cred = new DefaultAzureCredential();
         // var cred = new ManagedIdentityCredential("49cd35d4-b9e5-49ad-b477-0711710afb1a");
         // or define your own chain
-        var cred = new ChainedTokenCredential(
-            new EnvironmentCredential(),
-            new VisualStudioCodeCredential(),
-            new ClientSecretCredential(tenentId, clientId, clientSecret),
-            new ManagedIdentityCredential("49cd35d4-b9e5-49ad-b477-0711710afb1a")
-            );
+        //var cred = new ChainedTokenCredential(
+        //    new EnvironmentCredential(),
+        //    new VisualStudioCodeCredential(),
+        //    //new ClientSecretCredential(tenentId, clientId, clientSecret),
+        //    new ManagedIdentityCredential("49cd35d4-b9e5-49ad-b477-0711710afb1a")
+        //    );
 
 
         //var cred = new VisualStudioCredential();
         SecretClient kvClient = new SecretClient(new Uri(kvUri), cred);
 
-        var result = await kvClient.GetSecretAsync("geheim");
+        var result = await kvClient.GetSecretAsync("Geheim");
         Console.WriteLine($"Hello: {result.Value?.Value}");
     }
 }

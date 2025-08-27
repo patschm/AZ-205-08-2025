@@ -9,7 +9,7 @@ namespace AppConfig;
 internal class Program
 {
 
-    const string conStr = "Endpoint=";
+    const string conStr = "";
     static async Task Main(string[] args)
     {
        // await ReadConfigurationLocalAsync();
@@ -23,7 +23,7 @@ internal class Program
     {
         // From user-secrets
         // dotnet init
-        // dotnet user-secrets set APPC "Endpoint=https://ps-config.azconfig.io;Id=LDpu;Secret=zE8JVpCLRSBwkKyE+sHBE1uPnexZTenYGpvY2eQoY04="
+        // dotnet user-secrets set APPC "Endpoint="
         // var constr = configuration["APPC"];
         // Console.WriteLine(  constr);
         var builder = new ConfigurationBuilder();
@@ -41,35 +41,36 @@ internal class Program
     private static async Task ReadAppConfigurationAsync()
     {
         var builder = new ConfigurationBuilder();
+        //builder.AddUserSecrets<AppConfig.Program>(true)
         //ClientSecretCredential cred = new ClientSecretCredential(tenentId, clientId, clientSecret);
         //var env = Environment.GetEnvironmentVariable("Bla");
         //builder.AddAzureKeyVault(new Uri(kvUri), new DefaultAzureCredential());
         //builder.AddJsonFile("appsettings.json");
         builder.AddAzureAppConfiguration(opts =>
         {
-            opts.ConfigureKeyVault(kvopts =>
-            {
-                kvopts.SetCredential(new DefaultAzureCredential());
-            });
+            //opts.ConfigureKeyVault(kvopts =>
+            //{
+            //    kvopts.SetCredential(new DefaultAzureCredential());
+            //});
             //var omgeving = Environment.GetEnvironmentVariable("OMGEVING");
             //Console.WriteLine(omgeving);
-            opts.Connect(conStr).TrimKeyPrefix("AppConfig:").Select(KeyFilter.Any, "Production");
+            opts.Connect(conStr).Select("*", "Production").TrimKeyPrefix("AppConfig:MySetings:");
             //    .Select(KeyFilter.Any, "Production")
             //    .TrimKeyPrefix("KeyVault:MySetings:");
             //opts.ConfigureRefresh(refr => refr.Register("*", true));
-            opts.UseFeatureFlags(conf =>
-            {
-                conf.Select(KeyFilter.Any, "Production");
-                conf.CacheExpirationInterval = TimeSpan.FromSeconds(10);
-            });
+            //opts.UseFeatureFlags(conf =>
+            //{
+            //    conf.Select(KeyFilter.Any, "Production");
+            //    conf.CacheExpirationInterval = TimeSpan.FromSeconds(10);
+            //});
         });
         IConfiguration conf = builder.Build();
 
 
-        Console.WriteLine(conf["MySetings:hello"]);
+        Console.WriteLine(conf["hello"]);
         //Console.WriteLine(conf["KlantA:KeyVault:BackgroundColor"]);
         //Console.WriteLine(conf["ConnectionString"]);
-        Console.WriteLine(conf["Gehiem"]);
+        //Console.WriteLine(conf["Gehiem"]);
         //Task.Delay(35000).ContinueWith(pt=>   Console.WriteLine(conf["MySetings:hello"]));
         //Console.ReadLine();
         //Console.WriteLine($"{conf["Color"]}");
