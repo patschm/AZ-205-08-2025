@@ -9,7 +9,7 @@ namespace MSALDemo
     {
         public static string TenantID = "030b09d5-7f0f-40b0-8c01-03ac319b2d71";
         public static string ClientID = "0c5d75ca-66aa-479b-b39b-2b3ad6f93831";
-        public static string ClientSecret = "syg7Q~Fn3sknzb.ZrRxAqT~OSMRjVY2mzLIhl";
+        public static string ClientSecret = "";
         public static string[] Scopes = new string[] { "user.read", "profile", "openid", "email" };
         public static string BaseRedirectUrl = "http://localhost:8080";
         public static string RedirectUrl = $"{BaseRedirectUrl}/console";
